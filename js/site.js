@@ -12,7 +12,7 @@ const ale = (n) => { const x = Math.sin(n * 127.1 + 11.7) * 43758.5453; return (
 const vis = (e) => e.getBoundingClientRect();
 const img = (s, a = '', x = '') => `<img src="${esc(s)}" alt="${esc(a)}" ${x}>`;
 const textoParte = (p) => p.autoria === 'integral' ? 'Autoria integral' : 'Trabalho em equipe';
-const folhinhas = (p) => { const n = p.autoria === 'integral' ? 4 : p.pessoas || 3; return `<span class="fs" aria-hidden="true">${Array.from({ length: n }, (_, i) => `<u class="${p.autoria === 'integral' || i === 0 ? 'minha' : ''}"></u>`).join('')}</span>`; };
+const folhinhas = (p) => (p.paleta || []).length ? `<span class="fs" aria-hidden="true">${p.paleta.map((c) => `<u style="background:${esc(c)}"></u>`).join('')}</span>` : '';   /* paleta do cliente */
 const parte = (p) => `<span class="parte">${folhinhas(p)}${textoParte(p)}</span>`;
 
 /* logos de clientes, cada uma com link para o Instagram da marca */
@@ -175,7 +175,7 @@ function monta(p) {
   caso.innerHTML = `${topoVivo ? `<div class="capa-v ${p.vivo.tipo}">${vivo}</div>` : `<div class="capa ${p.capa.inteira ? 'inteira' : ''}">${img(p.capa.src, p.capa.alt)}</div>`}<h1 class="t c-t ${topoVivo ? 'solto' : ''}" tabindex="-1">${esc(p.nome)}</h1>
   <p class="c-r">${esc(p.resumo)}</p>
   <div class="c-f"><dl>${[['Cliente', p.cliente], ['Ano', p.ano], ['Categoria', p.categoria], ['Créditos', p.creditos]].filter((l) => l[1]).map(([a, v]) => `<div><dt>${a}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
-  <div class="c-p">${folhinhas(p)}<strong>${textoParte(p)}</strong><p>${p.autoria !== 'integral' && p.pessoas ? `Uma folha por pessoa. A azul é a minha, entre ${esc(p.pessoas)}. ` : ''}${esc(p.papel)}</p></div></div>
+  <div class="c-p"><strong>${textoParte(p)}</strong><p>${esc(p.papel)}</p>${folhinhas(p)}</div></div>
   ${topoVivo ? '' : `<div class="c-meio">${vivo}</div>`}<div class="c-textos">${T.map(bloco).join('')}</div>${p.clientes ? clientes(p) : ''}${G.length ? `<div class="c-g">${G.map(fig).join('')}</div>` : ''}
   ${p.instagram.length ? `<section class="c-ig"><h2>${esc(p.nome)} no Instagram</h2>${p.instagram.map((u) => `<a href="https://www.instagram.com/${esc(u)}/" target="_blank" rel="noopener"><strong>@${esc(u)}</strong><span>Abrir perfil</span></a>`).join('')}</section>` : ''}
   <a class="prox" href="#${x.slug}"><p>Próximo projeto</p><strong class="t">${esc(x.nome)}</strong>${img(x.vitrine, '', 'loading="lazy"')}</a><a class="fecha" href="#projetos" data-fecha>Fechar</a>`;

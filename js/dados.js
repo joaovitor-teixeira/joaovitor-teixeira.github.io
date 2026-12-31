@@ -66,6 +66,7 @@ window.PORTFOLIO = {
      instagram  perfis do cliente, sem o @ */
   projetos: [
     {
+      paleta: ['#2B1031', '#4A1F59', '#BA2A72', '#FFFFFF'], /* cores da marca */
       slug: 'grt-experience', nome: 'GRT Experience', cliente: 'Bernhoeft', ano: '2025 e 2026', categoria: 'Identidade de evento',
       autoria: 'integral', papel: 'Desenvolvimento dos materiais do evento, com foco na edição de 2025.',
       tom: 'claro', lugar: 'grande', inicio: 'capa', topo: 'capa', proporcao: '16 / 9', vitrine: 'img/vit-grt.jpg',
@@ -94,6 +95,7 @@ window.PORTFOLIO = {
       creditos: 'Fotos: divulgação Bernhoeft', instagram: ['bernhoeft.grt', 'bernhoeftconsultoria']
     },
     {
+      paleta: ['#FEC205', '#0D0C10', '#FFFFFF'], /* cores da marca */
       slug: 'maria-fumaca', nome: 'Maria Fumaça', cliente: 'Agência Maria Fumaça (MAFU)', ano: '', categoria: 'Agência de publicidade',
       autoria: 'equipe', papel: 'Design e criação para a agência e seus clientes, em conjunto com a equipe.',
       tom: 'cinza', lugar: 'largo', inicio: 'vivo', topo: 'vivo', vitrine: 'img/vit-mafu.jpg',
@@ -137,6 +139,7 @@ window.PORTFOLIO = {
       galeria: [], creditos: 'Criação: equipe Maria Fumaça', instagram: ['agenciamariafumaca']
     },
     {
+      paleta: ['#231F20', '#EA1E2A', '#F6A21E', '#FFFFFF'], /* cores da marca */
       slug: 'cadu-detail-garage', nome: 'Cadu Detail Garage', cliente: 'Cadu Detail Garage', ano: '', categoria: 'Marca e vídeos',
       autoria: 'integral', papel: 'Identidade visual, impressos e produção de vídeos para o Instagram.',
       tom: 'escuro', lugar: 'largo', inicio: 'vivo', topo: 'vivo', vitrine: 'img/vit-cadu.jpg',
@@ -164,6 +167,7 @@ window.PORTFOLIO = {
       creditos: '', instagram: ['caduugarage']
     },
     {
+      paleta: ['#FFE6D0', '#50392F', '#BA5A42', '#5A8A96'], /* cores da marca */
       slug: 'grace-tulipe', nome: 'Grace Tulipe', cliente: 'Grace Tulipe', ano: '', categoria: 'Marca e capa de livro',
       autoria: 'integral', papel: 'Marca, capa, lombada e contracapa.',
       tom: 'claro', lugar: 'lado', inicio: 'vivo', topo: 'vivo', vitrine: 'img/vit-grace.jpg',
@@ -183,6 +187,7 @@ window.PORTFOLIO = {
       creditos: '', instagram: ['gracetullipe']
     },
     {
+      paleta: ['#FB7E50', '#009F83', '#69709A', '#FFC548', '#CE1A19', '#F9EDDD'], /* cores da marca */
       slug: 'ekoa', nome: 'Ekoa', cliente: 'Ekoa', ano: '', categoria: 'Identidade visual',
       autoria: 'integral', papel: 'Marca, paleta cromática e sistema de elementos gráficos.',
       tom: 'cinza', lugar: 'grande', inicio: 'vivo', topo: 'vivo', vitrine: 'img/vit-ekoa.jpg',
@@ -208,6 +213,7 @@ window.PORTFOLIO = {
       creditos: '', instagram: []
     },
     {
+      paleta: ['#FF0152', '#590249', '#0E021C', '#FFFFFF'], /* cores da marca */
       slug: 'enzzo-botter', nome: 'Enzzo Botter', cliente: 'Enzzo Botter', ano: '', categoria: 'Identidade visual',
       autoria: 'integral', papel: 'Marca, símbolo e paleta cromática.',
       tom: 'escuro', lugar: 'lado', inicio: 'vivo', topo: 'vivo', vitrine: 'img/vit-enzzo.jpg',
@@ -238,6 +244,7 @@ window.PORTFOLIO = {
       creditos: '', instagram: []
     },
     {
+      paleta: ['#00212A', '#06967E', '#8FBEA9', '#FFFFFF'], /* cores da marca */
       slug: 'marcus-vinicius', nome: 'Marcus Vinicius', cliente: 'Marcus Vinicius, cirurgião-dentista', ano: '', categoria: 'Identidade visual',
       autoria: 'integral', papel: 'Marca, paleta cromática e definição tipográfica.',
       tom: 'claro', lugar: 'grande', inicio: 'vivo', topo: 'vivo', vitrine: 'img/vit-marcus.jpg',
